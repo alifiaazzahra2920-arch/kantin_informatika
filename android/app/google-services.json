@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "371511247613",
+    "project_id": "kantin-informatika",
+    "storage_bucket": "kantin-informatika.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:371511247613:android:e8aa228fb6d89dd4bff494",
+        "android_client_info": {
+          "package_name": "com.example.kantin_informatika"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVlGGEwbV-MpAd4XDdg6EyeHDRLoft5_Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:371511247613:android:183441946379290dbff494",
+        "android_client_info": {
+          "package_name": "com.example.kantin_informatika.dev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVlGGEwbV-MpAd4XDdg6EyeHDRLoft5_Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

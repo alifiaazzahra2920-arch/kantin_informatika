@@ -63,7 +63,7 @@ class LayananApi {
   Future<List<Menu>> ambilMenu() async {
     final tanggapan = await kirim(
       () => http.get(
-        Uri.parse('$alamatDasar/api/menu'),
+        Uri.parse('$alamatServer/api/menu'),
         headers: {'Accept': 'application/json'},
       ),
     );
@@ -86,7 +86,7 @@ class LayananApi {
   }) async {
     final tanggapan = await kirim(
       () => http.post(
-        Uri.parse('$alamatDasar/api/pesanan'),
+        Uri.parse('$alamatServer/api/pesanan'),
         headers: {
           'Accept': 'application/json',
           'Content-Type': 'application/json',

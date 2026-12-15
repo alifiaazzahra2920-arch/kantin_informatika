@@ -3,7 +3,7 @@ import 'package:http/http.dart' as http;
 import 'konfigurasi.dart';
 
 Future<void> ujiJaringan() async {
-  final alamat = Uri.parse('$alamatDasar/api/menu');
+  final alamat = Uri.parse('$alamatServer/api/menu');
   final tanggapan = await http.get(alamat);
 
   debugPrint('STATUS : ${tanggapan.statusCode}');
